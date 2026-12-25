@@ -27,30 +27,6 @@ require("mini.files").setup({
     },
 })
 
--- LUALINE
-require("lualine").setup({
-    options = {
-        theme = "auto",
-        component_separators = {
-            left = "",
-            right = "",
-        },
-        section_separators = {
-            left = "",
-            right = "",
-        },
-    },
-    sections = {
-        lualine_a = { "mode" },
-        lualine_b = { "branch", "diff", "diagnostics" },
-        lualine_c = { "filename" },
-        lualine_x = { "encoding", "fileformat", "filetype" },
-        lualine_y = { "progress" },
-        lualine_z = { "location" },
-    },
-})
-
-
 -- INDENT BLANKLINE
 local hooks = require("ibl.hooks")
 
@@ -100,11 +76,6 @@ require("mini.move").setup({
 
 -- MINI TRAILSPACE
 require("mini.trailspace").setup()
-
--- HIGHLIGHT COLORS
-require("nvim-highlight-colors").setup({
-    render = "background",
-})
 
 -- NVIM CMP
 local cmp = require("cmp")
