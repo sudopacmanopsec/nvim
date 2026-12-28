@@ -1,10 +1,11 @@
 vim.pack.add({
     -- theme
-    { src = "https://github.com/danfry1/lume" },
+    { src = "https://github.com/rebelot/kanagawa.nvim" },
     -- mini
     { src = "https://github.com/nvim-mini/mini.nvim" },
     -- UI Stuff
     { src = "https://github.com/nvim-treesitter/nvim-treesitter" },
+    { src = "https://github.com/brenoprata10/nvim-highlight-colors" },
     { src = "https://github.com/lukas-reineke/indent-blankline.nvim" },
     -- cmp & lsp
     { src = "https://github.com/neovim/nvim-lspconfig" },

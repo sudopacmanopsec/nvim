@@ -1,6 +1,6 @@
 -- THEME
 
-vim.cmd.colorscheme("lume")
+vim.cmd.colorscheme("kanagawa-dragon")
 
 -- GENERAL HIGHLIGHTS
 vim.api.nvim_set_hl(0, "Directory", { bg = "NONE" })
@@ -8,6 +8,13 @@ vim.api.nvim_set_hl(0, "SignColumn", { bg = "NONE" })
 vim.api.nvim_set_hl(0, "Normal", { bg = "NONE" })
 vim.api.nvim_set_hl(0, "NormalFloat", { bg = "NONE" })
 vim.api.nvim_set_hl(0, "LineNr", { bg = "NONE" })
+
+-- TRANSPARENT STATUSLINE
+vim.api.nvim_set_hl(0, "StatusLine", { fg = "#c5c9c5", bg = "NONE" })
+vim.api.nvim_set_hl(0, "StatusLineNC", { fg = "#625e5a", bg = "NONE" })
+vim.api.nvim_set_hl(0, "StatusLineMode", { fg = "#c4b28a", bg = "NONE", bold = true })
+vim.api.nvim_set_hl(0, "ColorColumn", { bg = "#1c1b19" })
+
 
 require("mini.files").setup({
     options = {
@@ -76,6 +83,11 @@ require("mini.move").setup({
 
 -- MINI TRAILSPACE
 require("mini.trailspace").setup()
+
+-- HIGHLIGHT COLORS
+require("nvim-highlight-colors").setup({
+    render = "background",
+})
 
 -- NVIM CMP
 local cmp = require("cmp")
