@@ -7,7 +7,8 @@ vim.api.nvim_set_hl(0, "Directory", { bg = "NONE" })
 vim.api.nvim_set_hl(0, "SignColumn", { bg = "NONE" })
 vim.api.nvim_set_hl(0, "Normal", { bg = "NONE" })
 vim.api.nvim_set_hl(0, "NormalFloat", { bg = "NONE" })
-vim.api.nvim_set_hl(0, "LineNr", { bg = "NONE" })
+vim.api.nvim_set_hl(0, "LineNr", { fg = "#625e5a", bg = "NONE" })
+vim.api.nvim_set_hl(0, "CursorLineNr", { fg = "#9e9b93", bg = "NONE", bold = true })
 
 -- TRANSPARENT STATUSLINE
 vim.api.nvim_set_hl(0, "StatusLine", { fg = "#c5c9c5", bg = "NONE" })
@@ -38,8 +39,8 @@ require("mini.files").setup({
 local hooks = require("ibl.hooks")
 
 hooks.register(hooks.type.HIGHLIGHT_SETUP, function()
-    vim.api.nvim_set_hl(0, "IblIndent", { fg = "#3d59a1" })
-    vim.api.nvim_set_hl(0, "IblScope", { fg = "#41a6b5" })
+    vim.api.nvim_set_hl(0, "IblIndent", { fg = "#393836" })
+    vim.api.nvim_set_hl(0, "IblScope", { fg = "#c4b28a" })
 end)
 
 require("ibl").setup({
