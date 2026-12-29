@@ -17,7 +17,7 @@ vim.keymap.set({ "n", "t" }, "<A-v>", function() terminal.toggle("vertical") end
 vim.keymap.set({ "n", "t" }, "<A-h>", function() terminal.toggle("horizontal") end, opts)
 vim.keymap.set({ "n", "t" }, "<A-i>", function() terminal.toggle("float") end, opts)
 -- toggle terminal
-vim.keymap.set("n", "<leader>v", function() terminal.new("vertical") end, opts)
+vim.keymap.set("n", "<leader>tv", function() terminal.new("vertical") end, opts)
 vim.keymap.set("n", "<leader>th", function() terminal.new("horizontal") end, opts)
 vim.keymap.set("t", "<C-x>", "<C-\\><C-n>", opts)
 
