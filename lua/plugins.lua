@@ -1,6 +1,8 @@
 vim.pack.add({
     -- theme
     { src = "https://github.com/rebelot/kanagawa.nvim" },
+    -- Terminal
+    { src = "https://github.com/zbirenbaum/nvterm" },
     -- files
     { src = "https://github.com/nvim-mini/mini.nvim" },
     { src = "https://github.com/stevearc/oil.nvim" },

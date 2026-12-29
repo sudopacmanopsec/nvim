@@ -16,7 +16,7 @@ vim.api.nvim_set_hl(0, "StatusLineNC", { fg = "#625e5a", bg = "NONE" })
 vim.api.nvim_set_hl(0, "StatusLineMode", { fg = "#c4b28a", bg = "NONE", bold = true })
 vim.api.nvim_set_hl(0, "ColorColumn", { bg = "#1c1b19" })
 
-
+-- Files
 require("mini.files").setup({
     options = {
         use_as_default_explorer = false,
@@ -58,6 +58,29 @@ require("ibl").setup({
 
 -- MINI PICK
 require("mini.pick").setup()
+-- Terminal
+require("nvterm").setup({
+  terminals = {
+    type_opts = {
+      float = {
+        relative = "editor",
+        row = 0.3,
+        col = 0.25,
+        width = 0.5,
+        height = 0.4,
+        border = "single",
+      },
+      horizontal = { location = "rightbelow", split_ratio = 0.3 },
+      vertical = { location = "rightbelow", split_ratio = 0.2 },
+    },
+  },
+})
+vim.api.nvim_create_autocmd("TermOpen", {
+  callback = function()
+    vim.opt_local.number = false
+    vim.opt_local.relativenumber = false
+  end,
+})
 
 -- OIL
 require("oil").setup({

@@ -1,6 +1,8 @@
 -- locals
 local MiniPick = require("mini.pick")
 local MiniVisits = require("mini.visits")
+local terminal = require("nvterm.terminal")
+local opts = { noremap = true, silent = true }
 
 -- FILES
 vim.keymap.set("n", "<leader>-", "<CMD>Oil<CR>", { desc = "Open parent directory" })
@@ -9,6 +11,15 @@ vim.keymap.set("n", "<leader>-", "<CMD>Oil<CR>", { desc = "Open parent directory
 vim.keymap.set("n", "<leader>lf", vim.lsp.buf.format, {
     desc = "LSP Format",
 })
+-- terminal
+-- persistent terminal
+vim.keymap.set({ "n", "t" }, "<A-v>", function() terminal.toggle("vertical") end, opts)
+vim.keymap.set({ "n", "t" }, "<A-h>", function() terminal.toggle("horizontal") end, opts)
+vim.keymap.set({ "n", "t" }, "<A-i>", function() terminal.toggle("float") end, opts)
+-- toggle terminal
+vim.keymap.set("n", "<leader>v", function() terminal.new("vertical") end, opts)
+vim.keymap.set("n", "<leader>th", function() terminal.new("horizontal") end, opts)
+vim.keymap.set("t", "<C-x>", "<C-\\><C-n>", opts)
 
 -- MOVE SELECTED LINES
 vim.keymap.set("v", "J", ":m '>+1<CR>gv=gv")
