@@ -59,6 +59,22 @@ require("ibl").setup({
 -- MINI PICK
 require("mini.pick").setup()
 
+-- OIL
+require("oil").setup({
+    default_file_explorer = true,
+    skip_confirm_for_simple_edits = true,
+    view_options = {
+        show_hidden = true,
+        natural_order = true,
+        is_always_hidden = function(name, _)
+            return name == ".."
+        end,
+    },
+    win_options = {
+        wrap = true,
+    },
+})
+
 -- MINI VISITS (HARPOON-LIKE FILE MARKS)
 require("mini.visits").setup()
 

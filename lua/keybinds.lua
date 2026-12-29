@@ -2,10 +2,8 @@
 local MiniPick = require("mini.pick")
 local MiniVisits = require("mini.visits")
 
--- DIR
-vim.keymap.set("n", "<leader>l", function()
-    require("dir").open()
-end, { desc = "Open directory explorer" })
+-- FILES
+vim.keymap.set("n", "<leader>-", "<CMD>Oil<CR>", { desc = "Open parent directory" })
 
 -- LSP
 vim.keymap.set("n", "<leader>lf", vim.lsp.buf.format, {
