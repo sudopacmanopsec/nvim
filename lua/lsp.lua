@@ -31,12 +31,12 @@ vim.lsp.config("lua_ls", {
 -- CLANG
 vim.lsp.config("clangd", {
     cmd = {
-        "clangd",
+        "/run/current-system/sw/bin/clangd",
         "--background-index",
         "--header-insertion=never",
         "--completion-style=detailed",
         "--function-arg-placeholders=0",
-        "--query-driver=/usr/bin/clang*,/usr/bin/cc,/usr/bin/c++",
+        "--query-driver=/run/current-system/sw/bin/cc,/run/current-system/sw/bin/c++,/nix/store/*-gcc-wrapper-*/bin/gcc*,/nix/store/*-clang-wrapper-*/bin/clang*",
     },
 
     filetypes = {
@@ -86,4 +86,3 @@ vim.lsp.enable({
     "zls",
     "gopls",
 })
-
